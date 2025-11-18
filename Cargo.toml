@@ -1,11 +1,11 @@
-[workspace]
+#[workspace]
 resolver = "2"
 
 [workspace.package]
 repository = "https://github.com/rust-cli/termtree"
 license = "MIT"
 edition = "2021"
-rust-version = "1.74"  # MSRV
+# rust-version = "1.74"  # MSRV
 include = [
   "build.rs",
   "src/**/*",
